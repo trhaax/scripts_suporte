@@ -10,7 +10,6 @@ import psutil
 from datetime import datetime
 
 def run_cmd(cmd):
-    """Executa coamndo e retorna saida limpa"""
     try:
         return subprocess.check_output(cmd, shell=True, text=True).strip()
     except subprocess.CalledProcessError:
